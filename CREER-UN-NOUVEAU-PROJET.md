@@ -1,5 +1,9 @@
 ## Commandes à utiliser 
 - cd esp
+
+#### IL faut sourcer la commande pour que ca marche
+- source ~/esp/esp-idf/export.sh
+#### Maintenant on peut commencer à utiliser idf.py 
 - idf.py create-project blink (nom du projet )
  - source ~/esp/esp-idf/export.sh
 
