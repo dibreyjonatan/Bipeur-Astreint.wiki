@@ -1,1 +1,0 @@
-* Procedure d'installation de ESP-IDF sur linux Ubuntu
